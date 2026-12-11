@@ -68,7 +68,7 @@ def get_tbs(bduss):
 
 def get_favorite(bduss):
     logger.info("获取关注的贴吧开始")
-    # 客户端关注的贴吧
+    # 客户端关注的贴
     returnData = {}
     i = 1
     data = {
